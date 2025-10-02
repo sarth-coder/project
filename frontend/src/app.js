@@ -1,25 +1,23 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import Navbar from './components/Navbar';
-import Home from './components/Home';
-import MechanicsList from './components/MechanicsList';
-import MechanicDetail from './components/MechanicDetail';
+import { BrowserRouter as Router, Route, Routes } from 'react-router-dom';
+import Navbar from './components/navbar';
+import Home from './components/home';
+import MechanicsList from './components/mechanicsList';
+import MechanicDetail from './components/mechanicDetail';
 import RegisterMechanic from './components/RegisterMechanic';
-import './App.css';
+import './app.css';
 
 function App() {
   return (
     <Router>
       <div className="App">
         <Navbar />
-        <main className="container">
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/mechanics" element={<MechanicsList />} />
-            <Route path="/mechanics/:id" element={<MechanicDetail />} />
-            <Route path="/register" element={<RegisterMechanic />} />
-          </Routes>
-        </main>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/mechanics" element={<MechanicsList />} />
+          <Route path="/mechanic/:id" element={<MechanicDetail />} />
+          <Route path="/register-mechanic" element={<RegisterMechanic />} />
+        </Routes>
       </div>
     </Router>
   );

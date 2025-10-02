@@ -1,0 +1,30 @@
+/* Minimal navbar styles to satisfy import */
+.navbar {
+  background: #0d6efd;
+  color: #fff;
+  padding: 0.5rem 1rem;
+}
+.nav-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand-logo {
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+.nav-menu a {
+  color: #fff;
+  text-decoration: none;
+}
+.nav-menu a:hover {
+  text-decoration: underline;
+}

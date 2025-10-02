@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { FaSearch, FaTools, FaUserPlus, FaStar } from 'react-icons/fa';
-import SearchBar from './SearchBar';
+import SearchBar from './searchBar';
 
 const Home = () => {
   const [searchResults, setSearchResults] = useState([]);
